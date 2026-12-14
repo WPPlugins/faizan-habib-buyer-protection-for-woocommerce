@@ -1,0 +1,87 @@
+.pbpwc-protection-box {
+	border: var(--pbpwc-border-width, 1px) solid var(--pbpwc-border-color, #e2e8f0);
+	border-radius: var(--pbpwc-border-radius, 10px);
+	padding: var(--pbpwc-padding-v, 16px) var(--pbpwc-padding-h, 18px);
+	background-color: var(--pbpwc-bg, #f8fafc);
+	margin: var(--pbpwc-margin-v, 16px) 0;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+	text-align: left;
+	transition: opacity 0.2s ease;
+	box-sizing: border-box;
+}
+
+.pbpwc-protection-box.pbpwc-loading {
+	opacity: 0.6;
+	pointer-events: none;
+}
+
+.pbpwc-protection-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 12px;
+	margin-bottom: 8px;
+}
+
+.pbpwc-protection-label {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	font-weight: var(--pbpwc-title-weight, 700);
+	font-size: var(--pbpwc-title-size-desktop, 15px);
+	color: var(--pbpwc-title-color, #0f172a);
+	cursor: pointer;
+	margin: 0 !important;
+	line-height: 1.3;
+}
+
+.pbpwc-protection-label input[type="checkbox"] {
+	width: 18px;
+	height: 18px;
+	accent-color: var(--pbpwc-checkbox-color, #1d4ed8);
+	cursor: pointer;
+	margin: 0;
+	flex-shrink: 0;
+}
+
+.pbpwc-protection-price {
+	font-weight: var(--pbpwc-title-weight, 700);
+	font-size: var(--pbpwc-title-size-desktop, 15px);
+	color: var(--pbpwc-price-color, #0f172a);
+	white-space: nowrap;
+}
+
+.pbpwc-protection-body {
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+	color: var(--pbpwc-desc-color, #475569);
+	font-size: var(--pbpwc-desc-size-desktop, 13.5px);
+	line-height: var(--pbpwc-desc-line-height, 1.45);
+}
+
+.pbpwc-protection-icon {
+	color: var(--pbpwc-icon-color, #16a34a);
+	flex-shrink: 0;
+	margin-top: 2px;
+}
+
+@media (max-width: 1024px) {
+	.pbpwc-protection-label,
+	.pbpwc-protection-price {
+		font-size: var(--pbpwc-title-size-tablet, 15px);
+	}
+	.pbpwc-protection-body {
+		font-size: var(--pbpwc-desc-size-tablet, 13px);
+	}
+}
+
+@media (max-width: 767px) {
+	.pbpwc-protection-label,
+	.pbpwc-protection-price {
+		font-size: var(--pbpwc-title-size-mobile, 14px);
+	}
+	.pbpwc-protection-body {
+		font-size: var(--pbpwc-desc-size-mobile, 12.5px);
+	}
+}
